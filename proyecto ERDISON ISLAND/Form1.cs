@@ -115,6 +115,11 @@ namespace proyecto_ERDISON_ISLAND
         {
             SacProductos();
         }
+
+        private void hola_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
 
